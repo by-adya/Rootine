@@ -11,7 +11,7 @@ A calm, sophisticated, botanical productivity application where consistent actio
 
 ---
 
-## ✨ Features & Architecture Highlights
+## Features & Architecture Highlights
 
 ### 1. Distinct Tracking Modes
 - **Daily Habits**: Built for daily cadence. Track everyday habits like meditation, reading, and hydration.
@@ -83,7 +83,7 @@ rootine/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Prerequisites
 - **Node.js** (v18.0.0 or higher)
